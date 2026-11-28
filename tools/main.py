@@ -79,3 +79,22 @@ from gen_assets import pack_icon
 pack_icon(__import__("os").path.join(__import__("common").BP, "pack_icon.png"))
 pack_icon(__import__("os").path.join(__import__("common").RP, "pack_icon.png"))
 print("Build complete.")
+
+def package():
+    import zipfile
+    import os
+    from common import ROOT as ROOT_DIR, BP as BP_DIR, RP as RP_DIR
+    dist = os.path.join(ROOT_DIR, "dist")
+    os.makedirs(dist, exist_ok=True)
+    for name, src in (("EdgeCrafters_BP.mcpack", BP_DIR), ("EdgeCrafters_RP.mcpack", RP_DIR)):
+        path = os.path.join(dist, name)
+        if os.path.exists(path):
+            os.remove(path)
+        with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+            for root, _, files in os.walk(src):
+                for f in files:
+                    full = os.path.join(root, f)
+                    z.write(full, os.path.relpath(full, src))
+    print("Packaged .mcpack files in dist/")
+
+package()
