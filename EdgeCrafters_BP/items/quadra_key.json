@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ec:quadra_key",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "quadra_key",
+      "minecraft:display_name": {
+        "value": "\u00a77Keys: \u00a7cQuadra Turbo-R"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ec:cyberpsycho",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/cyberpsycho"
+      },
+      "geometry": {
+        "default": "geometry.ec.humanoid"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "0f0f0f",
+        "overlay_color": "ff2828"
+      },
+      "animations": {
+        "walk": "animation.ec.humanoid.walk",
+        "idle": "animation.ec.humanoid.idle"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed > 0.1"
+          },
+          {
+            "idle": "query.modified_move_speed <= 0.1"
+          }
+        ]
+      }
+    }
+  }
+}

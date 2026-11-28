@@ -1,0 +1,55 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "ec:rocket",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0.25,
+        "height": 0.25
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:projectile": {
+        "gravity": 0.02,
+        "inertia": 0.999,
+        "uncertainty_base": 1.5,
+        "uncertainty_multiplier": 1,
+        "power": 2.0,
+        "anchor": 1,
+        "offset": [
+          0,
+          0.1,
+          0
+        ],
+        "hit_sound": "bow.hit",
+        "on_hit": {
+          "impact_damage": {
+            "damage": 14,
+            "knockback": true
+          },
+          "remove_on_hit": {},
+          "particle_on_hit": {
+            "on_entity_hit": true,
+            "on_other_hit": true,
+            "num_particles": 6,
+            "particle_type": "ec:impact"
+          },
+          "explosion": {
+            "fuse_sense": false,
+            "fuse_lit": true,
+            "power": 2,
+            "causes_fire": false,
+            "destroy_affected_by_griefing": true
+          }
+        }
+      }
+    }
+  }
+}

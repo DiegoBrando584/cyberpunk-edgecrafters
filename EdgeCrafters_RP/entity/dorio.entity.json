@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ec:dorio",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dorio"
+      },
+      "geometry": {
+        "default": "geometry.ec.humanoid"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "463a37",
+        "overlay_color": "c83c32"
+      },
+      "animations": {
+        "walk": "animation.ec.humanoid.walk",
+        "idle": "animation.ec.humanoid.idle"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed > 0.1"
+          },
+          {
+            "idle": "query.modified_move_speed <= 0.1"
+          }
+        ]
+      }
+    }
+  }
+}

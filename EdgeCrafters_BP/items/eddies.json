@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ec:eddies",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "eddies",
+      "minecraft:display_name": {
+        "value": "\u00a76Eddies \u00a77(right-click to bank)"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

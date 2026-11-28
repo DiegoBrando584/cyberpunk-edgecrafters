@@ -1,0 +1,63 @@
+{
+  "resource_pack_name": "edgecrafters",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "david_pistol": {
+      "textures": "textures/items/david_pistol"
+    },
+    "rebecca_shotgun": {
+      "textures": "textures/items/rebecca_shotgun"
+    },
+    "kang_tao_smg": {
+      "textures": "textures/items/kang_tao_smg"
+    },
+    "arasaka_katana": {
+      "textures": "textures/items/arasaka_katana"
+    },
+    "monowire": {
+      "textures": "textures/items/monowire"
+    },
+    "sandevistan": {
+      "textures": "textures/items/sandevistan"
+    },
+    "gorilla_arms": {
+      "textures": "textures/items/gorilla_arms"
+    },
+    "mantis_blades": {
+      "textures": "textures/items/mantis_blades"
+    },
+    "kiroshi_optics": {
+      "textures": "textures/items/kiroshi_optics"
+    },
+    "subdermal_armor": {
+      "textures": "textures/items/subdermal_armor"
+    },
+    "reflex_tuner": {
+      "textures": "textures/items/reflex_tuner"
+    },
+    "neural_link": {
+      "textures": "textures/items/neural_link"
+    },
+    "maxdoc": {
+      "textures": "textures/items/maxdoc"
+    },
+    "suppressant": {
+      "textures": "textures/items/suppressant"
+    },
+    "eddies": {
+      "textures": "textures/items/eddies"
+    },
+    "shard": {
+      "textures": "textures/items/shard"
+    },
+    "kusanagi_key": {
+      "textures": "textures/items/kusanagi_key"
+    },
+    "quadra_key": {
+      "textures": "textures/items/quadra_key"
+    },
+    "city_projector": {
+      "textures": "textures/items/city_projector"
+    }
+  }
+}

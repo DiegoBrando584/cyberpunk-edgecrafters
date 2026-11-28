@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Cyberpunk: EdgeCrafters [RP]",
+    "description": "Models, skins, animations, particles and Night City atmosphere for EdgeCrafters.",
+    "uuid": "f7eda533-e759-4f3b-ab4d-d2cef5f8763a",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "80a15a1d-06b9-4e18-80b6-751f105cff2e",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
