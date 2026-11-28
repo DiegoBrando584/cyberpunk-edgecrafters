@@ -1,0 +1,185 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.ec.quadra",
+        "texture_width": 32,
+        "texture_height": 32,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7,
+                2,
+                -15
+              ],
+              "size": [
+                14,
+                6,
+                30
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                8,
+                -7
+              ],
+              "size": [
+                12,
+                8,
+                15
+              ],
+              "uv": [
+                0,
+                12
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                16,
+                -3
+              ],
+              "size": [
+                12,
+                1,
+                8
+              ],
+              "uv": [
+                0,
+                24
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wheelFL",
+          "pivot": [
+            -7,
+            4,
+            -10
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                1,
+                -13
+              ],
+              "size": [
+                2,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                26
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wheelFR",
+          "pivot": [
+            7,
+            4,
+            -10
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6,
+                1,
+                -13
+              ],
+              "size": [
+                2,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                26
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "wheelRL",
+          "pivot": [
+            -7,
+            4,
+            9
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                1,
+                6
+              ],
+              "size": [
+                2,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                26
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wheelRR",
+          "pivot": [
+            7,
+            4,
+            9
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6,
+                1,
+                6
+              ],
+              "size": [
+                2,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                26
+              ],
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

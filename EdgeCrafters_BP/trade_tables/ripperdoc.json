@@ -1,0 +1,188 @@
+{
+  "tiers": [
+    {
+      "groups": [
+        {
+          "trades": [
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 60
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:sandevistan",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            },
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 45
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:mantis_blades",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            },
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 45
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:gorilla_arms",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "trades": [
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 35
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:kiroshi_optics",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            },
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 30
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:subdermal_armor",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            },
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 25
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:reflex_tuner",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "trades": [
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 20
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:maxdoc",
+                  "quantity": 4
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            },
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 12
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:suppressant",
+                  "quantity": 3
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            },
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 55
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:rebecca_shotgun",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            },
+            {
+              "wants": [
+                {
+                  "item": "ec:eddies",
+                  "quantity": 30
+                }
+              ],
+              "gives": [
+                {
+                  "item": "ec:quadra_key",
+                  "quantity": 1
+                }
+              ],
+              "max_uses": 9999,
+              "trader_exp": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

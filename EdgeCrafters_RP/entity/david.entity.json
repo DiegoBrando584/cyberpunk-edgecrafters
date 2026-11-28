@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ec:david",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/david"
+      },
+      "geometry": {
+        "default": "geometry.ec.humanoid"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "1c1c22",
+        "overlay_color": "d22330"
+      },
+      "animations": {
+        "walk": "animation.ec.humanoid.walk",
+        "idle": "animation.ec.humanoid.idle"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed > 0.1"
+          },
+          {
+            "idle": "query.modified_move_speed <= 0.1"
+          }
+        ]
+      }
+    }
+  }
+}

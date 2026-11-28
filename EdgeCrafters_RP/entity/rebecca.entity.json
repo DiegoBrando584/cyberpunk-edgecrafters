@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ec:rebecca",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/rebecca"
+      },
+      "geometry": {
+        "default": "geometry.ec.humanoid"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "96ebe6",
+        "overlay_color": "dc3c5a"
+      },
+      "animations": {
+        "walk": "animation.ec.humanoid.walk",
+        "idle": "animation.ec.humanoid.idle"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed > 0.1"
+          },
+          {
+            "idle": "query.modified_move_speed <= 0.1"
+          }
+        ]
+      }
+    }
+  }
+}

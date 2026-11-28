@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ec:neural_link",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "neural_link",
+      "minecraft:display_name": {
+        "value": "\u00a7dNeural Link \u00a77(use: Sandevistan / sneak+use: Optic Scan)"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:foil": true
+    }
+  }
+}

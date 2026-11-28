@@ -1,0 +1,131 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.ec.kusanagi",
+        "texture_width": 32,
+        "texture_height": 32,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            8,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                4,
+                -11
+              ],
+              "size": [
+                10,
+                8,
+                22
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -3,
+                12,
+                -4
+              ],
+              "size": [
+                6,
+                4,
+                8
+              ],
+              "uv": [
+                0,
+                12
+              ]
+            },
+            {
+              "origin": [
+                -1,
+                13,
+                -12
+              ],
+              "size": [
+                2,
+                2,
+                6
+              ],
+              "uv": [
+                16,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wheelF",
+          "pivot": [
+            0,
+            5,
+            -10
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                1,
+                -14
+              ],
+              "size": [
+                2,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wheelR",
+          "pivot": [
+            0,
+            5,
+            8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                1,
+                4
+              ],
+              "size": [
+                2,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                16
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

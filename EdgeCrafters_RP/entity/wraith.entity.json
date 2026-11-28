@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ec:wraith",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/wraith"
+      },
+      "geometry": {
+        "default": "geometry.ec.humanoid"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "2a2624",
+        "overlay_color": "9696a0"
+      },
+      "animations": {
+        "walk": "animation.ec.humanoid.walk",
+        "idle": "animation.ec.humanoid.idle"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed > 0.1"
+          },
+          {
+            "idle": "query.modified_move_speed <= 0.1"
+          }
+        ]
+      }
+    }
+  }
+}

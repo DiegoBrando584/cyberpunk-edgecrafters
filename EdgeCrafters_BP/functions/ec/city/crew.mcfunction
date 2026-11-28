@@ -1,0 +1,11 @@
+summon ec:david ~10 ~1 ~2
+summon ec:lucy ~8 ~1 ~5
+summon ec:rebecca ~12 ~1 ~4
+summon ec:maine ~6 ~1 ~8
+summon ec:dorio ~14 ~1 ~6
+summon ec:kiwi ~9 ~1 ~8
+summon ec:pilar ~13 ~1 ~8
+summon ec:falco ~16 ~1 ~2
+summon ec:ripperdoc ~24 ~1 ~4
+summon ec:kusanagi ~18 ~1 ~-12
+summon ec:quadra ~-20 ~1 ~8

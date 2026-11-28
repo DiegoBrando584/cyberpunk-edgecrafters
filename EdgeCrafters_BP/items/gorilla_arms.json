@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ec:gorilla_arms",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "gorilla_arms",
+      "minecraft:display_name": {
+        "value": "\u00a7eGorilla Arms \u00a77(right-click to install)"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:foil": true
+    }
+  }
+}
